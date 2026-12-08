@@ -4,6 +4,6 @@
 
 ### Desenvolvedor Python Back-end
 
-![Banner](Banner de Desenvolvedor Back-End em Neon Azul)
+![Banner](Banner de Desenvolvedor Back-End em Neon Azul.png)
 
 </div>
