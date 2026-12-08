@@ -61,15 +61,17 @@ API REST desenvolvida com Django REST Framework para gerenciamento de filmes, at
 - Django Master — Arquitetura e Modelagem de Sistemas Modernos
 - Python — Curso em Vídeo (Mundos 1, 2 e 3)
 
+
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JoaoEmanoell&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JoaoEmanoell&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoEmanoell&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JoaoEmanoell&layout=compact&theme=tokyonight)
 
 </div>
+
 
 ## 📫 Contato
 
